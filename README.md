@@ -1,3 +1,3 @@
 # Kokoa clone wheekri (html css)
 
-Css got so much better!
+HTML and css got so much fun!
