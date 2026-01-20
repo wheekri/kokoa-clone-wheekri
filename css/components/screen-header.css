@@ -1,0 +1,43 @@
+.screen-header{
+    display: flex;
+    justify-content: space-between;
+    padding: var(--horizontal-space);
+    align-items: center;
+}
+
+.screen-header__title{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.screen-header__icons span{
+    margin-left: 23px;
+}
+
+.screen-header__fornewmenu{
+    position: relative;
+    display: inline-block; /*부모의 영역을 칸 하나에 딱 맞추는 역할을 한다*/
+}
+
+.screen-header__newmenu{
+    background-color: tomato;
+    position: absolute; /*absolute를 쓰는 순간 유령이 되어 일반적인 문서 흐름에 영향을 받지 않는다*/
+    height: 6px;
+    width: 6px;
+    border-radius: 3px;
+    top: -6px;
+    right: -5px;
+}
+
+@keyframes rotateGear{
+    from{
+        transform: none;
+    }
+    to{
+        transform: rotateZ(360deg);
+    }
+}
+
+.screen-header__icons .fa-gear:hover{
+    animation: rotateGear 1s linear infinite;
+}
